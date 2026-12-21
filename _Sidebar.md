@@ -1,0 +1,18 @@
+**[Relay FDE Wiki](https://github.com/401kAlternate/fde/wiki)**
+
+1. [Getting started](https://github.com/401kAlternate/fde/wiki/Getting-Started)
+2. [Customer discovery and problem framing](https://github.com/401kAlternate/fde/wiki/Customer-Discovery)
+3. [System architecture](https://github.com/401kAlternate/fde/wiki/System-Architecture)
+4. [Operator workflow](https://github.com/401kAlternate/fde/wiki/Operator-Workflow)
+5. [REST API and idempotency](https://github.com/401kAlternate/fde/wiki/REST-API-and-Idempotency)
+6. [AI triage and evaluation](https://github.com/401kAlternate/fde/wiki/AI-Triage-and-Evaluation)
+7. [Durable background worker](https://github.com/401kAlternate/fde/wiki/Background-Worker)
+8. [Notifications, CRM and reconciliation](https://github.com/401kAlternate/fde/wiki/Integrations-and-Recovery)
+9. [Deployment and public sandbox](https://github.com/401kAlternate/fde/wiki/Deployment-and-Public-Sandbox)
+10. [Security and data boundaries](https://github.com/401kAlternate/fde/wiki/Security-and-Data-Boundaries)
+11. [Testing and benchmark evidence](https://github.com/401kAlternate/fde/wiki/Testing-and-Benchmarks)
+12. [Operations and troubleshooting](https://github.com/401kAlternate/fde/wiki/Operations-and-Troubleshooting)
+13. [Pilot business case and acceptance](https://github.com/401kAlternate/fde/wiki/Pilot-Business-Case)
+14. [Scaling roadmap](https://github.com/401kAlternate/fde/wiki/Scaling-Roadmap)
+15. [FDE interview walkthrough](https://github.com/401kAlternate/fde/wiki/Interview-Walkthrough)
+16. [Contributing and maintenance](https://github.com/401kAlternate/fde/wiki/Contributing-and-Maintenance)
